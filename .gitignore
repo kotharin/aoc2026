@@ -1,0 +1,12 @@
+.ionide/
+
+.vscode/
+
+bin/
+
+obj/
+
+TestResults/
+.fake
+
+.DS_Store
